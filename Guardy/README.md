@@ -14,6 +14,10 @@ A lightweight, fluent security headers middleware for ASP.NET Core applications.
   - `X-XSS-Protection`
   - `Referrer-Policy`
 
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
 ## Installation
 
 Add the Guardy project reference or NuGet package to your ASP.NET Core application:
