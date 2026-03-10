@@ -7,7 +7,7 @@
 
 		<!-- NuGet Package Configuration -->
 		<PackageId>Guardy</PackageId>
-		<Version>1.0.0</Version>
+		<Version>1.1.0</Version>
 		<Authors>Saba Makharashvili</Authors>
 		<PackageTags>middleware;aspnetcore;configuration</PackageTags>
 		<PackageLicenseExpression>MIT</PackageLicenseExpression>
